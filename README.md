@@ -2,7 +2,6 @@
 
 Projeto avaliativo da unidade **SCTEC Aperfeiçoar — Integração de IA com Dados T2**, desenvolvido para a **Opção A: Risco de Crédito**.
 
-> O vídeo de apresentação foi desconsiderado conforme orientação do projeto. Este repositório concentra a análise, o pipeline reprodutível, o modelo serializado e a API.
 
 ## 1. Contexto de negócio
 
